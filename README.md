@@ -1,4 +1,4 @@
-# Grub-theme-Tendou-Aris-BlueArchive
+# Manosaba-Grub-theme
 ## 1.简介(Introduce)
 - 1.The grub theme is about manosaba which from the game Magical Girl Witch Trials.
 - 1.这是一个manosaba主题，来自游戏《魔法少女的魔女审判》
